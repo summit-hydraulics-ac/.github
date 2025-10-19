@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.env
+output/
+*.json
+!package.json
+!package-lock.json
+.DS_Store
+playwright-report/
+test-results/
+downloads/
